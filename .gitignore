@@ -1,0 +1,37 @@
+# Python & Studio
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Environment & Secrets (NEVER COMMIT)
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Local Studio Data & SQLite Databases
+studio/data/
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+
+# WordPress & Build Artifacts
+dist/
+*.zip
+wordpress/plugin/fifth-view-core/vendor/
+wp-config.php
+wp-content/uploads/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

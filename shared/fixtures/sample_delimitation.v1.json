@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "external_id": "fixture-delimitation-india-0001",
+  "is_dev_fixture": true,
+  "title": "India's Delimitation Debate: Representation, Federalism, and the Freeze Beyond 2026",
+  "slug": "delimitation-in-india",
+  "editorial_summary": "Development fixture: An examination of the constitutional freeze on Lok Sabha seat allocation, demographic divergence between northern and southern states, and five competing frameworks for post-2026 delimitation.",
+  "category": "Politics and Governance",
+  "tags": ["Delimitation", "Lok Sabha", "Federalism", "Constitutional Law"],
+  "topics": ["Federalism", "Electoral Reform", "Constitutional Law"],
+  "is_evergreen": true,
+  "ads_disabled": false,
+  "research_cutoff_date": "2026-12-01",
+  "shared_background": {
+    "sections": [
+      {
+        "heading": "Constitutional Mandate and the 1976 & 2001 Freezes",
+        "body_html": "<p>Under Article 81 of the Constitution of India, Lok Sabha seats are allocated among states so that the ratio between population and seats is, as far as practicable, uniform across states [cite:SRC-01]. The 42nd Constitutional Amendment (1976) froze inter-state seat allocation at the 1971 Census level until 2001 to avoid penalising states that implemented family planning programmes. The 84th Constitutional Amendment (2001) extended this freeze until the first Census taken after 2026 [cite:SRC-02].</p>",
+        "citation_ids": ["SRC-01", "SRC-02"]
+      },
+      {
+        "heading": "Demographic Divergence and Institutional Stakes",
+        "body_html": "<p>Over five decades, fertility rates declined faster in southern and several coastal states than in northern states such as Uttar Pradesh and Bihar. Because the 2021 Census was postponed, the timing of the first post-2026 Census and the resulting Delimitation Commission's terms of reference remain central constitutional questions [cite:SRC-03].</p>",
+        "citation_ids": ["SRC-03"]
+      }
+    ],
+    "uncertainties": [
+      "The exact publication date of the next decennial Census and whether Parliament will expand total Lok Sabha strength beyond 543 seats remain undecided."
+    ]
+  },
+  "perspectives": {
+    "far_left": {
+      "id": "far_left",
+      "label": "Far Left",
+      "headline": "Equal Suffrage Cannot Be Sacrificed, But Federal Redistribution Requires Deepening Fiscal Democracy",
+      "subtitle": "Why population-based representation must be paired with binding fiscal transfers and decentralised power.",
+      "thesis": "Diluting the weight of an individual citizen's vote in populous northern states entrenches structural inequality, yet unchecked centralisation without guaranteed fiscal devolution would worsen regional resentment.",
+      "body_html": "<p>From an egalitarian democratic standpoint, the principle of one person, one vote is foundational. Freezing seat allocation at 1971 levels means a voter in a rapidly growing state effectively exercises less parliamentary weight than a voter elsewhere [cite:SRC-01].</p><p>However, treating delimitation solely as an arithmetic exercise ignores the political economy of Indian federalism. Expanding Lok Sabha seats while strengthening the Rajya Sabha's federal veto and constitutionalising Finance Commission transfers can protect southern states without denying northern working-class citizens equal suffrage [cite:SRC-02].</p>",
+      "citation_ids": ["SRC-01", "SRC-02"],
+      "reading_time_minutes": 4
+    },
+    "centre_left": {
+      "id": "centre_left",
+      "label": "Centre Left",
+      "headline": "Balancing Equal Representation with Federal Consensus Through Institutional Safeguards",
+      "subtitle": "Expanding Parliament while protecting southern states' relative seat share and fiscal incentives.",
+      "thesis": "A negotiated federal compact—combining a larger Lok Sabha with weighted Rajya Sabha representation and fiscal protections—is essential to prevent a north-south constitutional crisis.",
+      "body_html": "<p>India's 1976 and 2001 freezes were deliberate federal compromises designed to reward states that achieved population stabilisation and human development gains [cite:SRC-02]. Abruptly shifting seats strictly by raw population would penalise states that invested heavily in public health and education.</p><p>A constructive path involves expanding the Lok Sabha so no state loses absolute seats, while pairing delimitation with stronger Finance Commission equity weights and a revitalised Inter-State Council [cite:SRC-03].</p>",
+      "citation_ids": ["SRC-02", "SRC-03"],
+      "reading_time_minutes": 4
+    },
+    "centre": {
+      "id": "centre",
+      "label": "Centre",
+      "headline": "Resolving the Tension Between Article 81 Proportionality and Federal Stability",
+      "subtitle": "Practical options for post-2026 delimitation within India's constitutional framework.",
+      "thesis": "India must reconcile the constitutional norm of equal voter representation with the practical necessity of maintaining broad inter-state consensus across its federal union.",
+      "body_html": "<p>The delimitation impasse reflects a genuine conflict between two constitutional values: democratic equality of citizens under Article 81 and federal balance among constituent states [cite:SRC-01].</p><p>Policy proposals include expanding the House to roughly 750–850 seats so no state's absolute count falls, decoupling Finance Commission tax devolution from raw population weights, or adopting hybrid formulas that phase in demographic updates gradually [cite:SRC-03].</p>",
+      "citation_ids": ["SRC-01", "SRC-03"],
+      "reading_time_minutes": 4
+    },
+    "centre_right": {
+      "id": "centre_right",
+      "label": "Centre Right",
+      "headline": "Restoring Democratic Proportionality While Rewarding Governance Efficiency",
+      "subtitle": "Why updating constituencies is overdue, provided fiscal discipline and federal autonomy are respected.",
+      "thesis": "Indefinite freezes distort democratic accountability and create oversized constituencies; updating seat counts must proceed alongside clearer fiscal autonomy for high-performing states.",
+      "body_html": "<p>Constituency sizes in India have diverged sharply since 1971, undermining the link between MPs and voters [cite:SRC-01]. A modernising democracy cannot permanently suspend Article 81.</p><p>To address legitimate concerns from southern states, the Union should pair seat expansion with greater state-level fiscal autonomy and performance-linked grants rather than perpetuating outdated electoral maps [cite:SRC-02].</p>",
+      "citation_ids": ["SRC-01", "SRC-02"],
+      "reading_time_minutes": 4
+    },
+    "far_right": {
+      "id": "far_right",
+      "label": "Far Right",
+      "headline": "National Sovereignty and Equal Citizenship Demand Ending Permanent Regional Vetoes",
+      "subtitle": "Why the Union Parliament must reflect India's actual population without perpetual constitutional freezes.",
+      "thesis": "India is an indestructible Union of citizens rather than a loose confederation; permanent freezes artificially suppress the democratic weight of the Hindi heartland.",
+      "body_html": "<p>Repeatedly extending the 1971 freeze subordinates national democratic equality to regional political bargaining [cite:SRC-02]. Every Indian citizen's vote must carry equal weight in choosing the national government, regardless of state boundaries [cite:SRC-01].</p><p>While expanding total parliamentary seats can smooth the transition, national unity requires rejecting proposals that institutionalise permanent regional quotas in the Lok Sabha [cite:SRC-03].</p>",
+      "citation_ids": ["SRC-01", "SRC-02", "SRC-03"],
+      "reading_time_minutes": 4
+    }
+  },
+  "comparison": {
+    "agreements": [
+      "The 1971 freeze created wide disparities in constituency population sizes across India.",
+      "Reducing any state's absolute number of Lok Sabha seats is politically unviable."
+    ],
+    "disagreements": [
+      "Whether citizen-level vote equality (Article 81) or federal state-level balance should take precedence.",
+      "Whether Rajya Sabha reform or fiscal devolution can adequately offset relative Lok Sabha share loss."
+    ],
+    "rows": [
+      {
+        "dimension": "Primary Principle",
+        "far_left": "Equal suffrage + fiscal equity",
+        "centre_left": "Federal compact + human dev incentives",
+        "centre": "Constitutional balance + gradualism",
+        "centre_right": "Accountable proportionality + state autonomy",
+        "far_right": "National citizen equality"
+      },
+      {
+        "dimension": "Preferred Mechanism",
+        "far_left": "Expand Lok Sabha + empower Rajya Sabha",
+        "centre_left": "Expand Lok Sabha + protect state shares",
+        "centre": "Hybrid formula + phased expansion",
+        "centre_right": "Update seats + fiscal devolution",
+        "far_right": "Full population-based reapportionment"
+      }
+    ],
+    "unresolved_questions": [
+      "Exact timeline of the next Census and statutory terms of the next Delimitation Commission."
+    ]
+  },
+  "sources": [
+    {
+      "source_id": "SRC-01",
+      "title": "Constitution of India — Article 81 (Composition of the House of the People)",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "publication_date": "1950-01-26",
+      "url": "https://legislative.gov.in/constitution-of-india/",
+      "source_type": "primary_legal",
+      "retrieval_date": "2026-12-01",
+      "retrieval_status": "full_document"
+    },
+    {
+      "source_id": "SRC-02",
+      "title": "The Constitution (Eighty-fourth Amendment) Act, 2001",
+      "publisher": "India Code",
+      "publication_date": "2002-02-21",
+      "url": "https://www.indiacode.nic.in/",
+      "source_type": "primary_legal",
+      "retrieval_date": "2026-12-01",
+      "retrieval_status": "full_document"
+    },
+    {
+      "source_id": "SRC-03",
+      "title": "Delimitation and Federalism in India: Demographic Projections and Institutional Options",
+      "publisher": "Development Fixture Reference",
+      "publication_date": "2025-06-15",
+      "url": "https://example.in/dev-fixture-source",
+      "source_type": "think_tank",
+      "retrieval_date": "2026-12-01",
+      "retrieval_status": "full_document"
+    }
+  ],
+  "corrections": [],
+  "seo": {
+    "seo_title": "India's Delimitation Debate Explained: Five Perspectives",
+    "meta_description": "Explore the constitutional freeze on Lok Sabha seats and five ideological perspectives on India's post-2026 delimitation debate.",
+    "og_title": "India's Delimitation Debate: Five Perspectives | The Fifth View",
+    "og_description": "One issue, five perspectives: how different political traditions view India's post-2026 delimitation question.",
+    "image_alt_suggestion": "Parliament of India building representing constitutional seat allocation"
+  },
+  "verification_summary": {
+    "critical_unresolved": 0,
+    "high_unresolved": 0,
+    "medium_unresolved": 0,
+    "supported_claims": 6,
+    "gate_passed": true,
+    "cutoff_date": "2026-12-01",
+    "notes": "Development fixture only. Do not publish to production."
+  }
+}

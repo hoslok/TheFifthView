@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ topic.title }} — The Fifth View Studio</title>
+  <link rel="stylesheet" href="/static/studio.css" />
+</head>
+<body>
+  <header class="st-header">
+    <div class="st-wrap">
+      <a href="/" class="st-back">&larr; Dashboard</a>
+      <h1>{{ topic.title }}</h1>
+      <span class="st-meta">Status: <strong>{{ topic.status }}</strong> · Spend: <strong>${{ topic_spend }} / ${{ topic.max_budget_usd }}</strong></span>
+    </div>
+  </header>
+
+  <main class="st-wrap">
+    <section class="st-card st-actions">
+      <form method="post" action="/topics/{{ topic.topic_id }}/run" style="display:inline;">
+        <button type="submit" class="st-btn" {% if is_running %}disabled{% endif %}>
+          {% if is_running %}Running Pipeline...{% else %}Run / Resume Pipeline{% endif %}
+        </button>
+      </form>
+      {% if is_running %}
+      <form method="post" action="/topics/{{ topic.topic_id }}/cancel" style="display:inline;">
+        <button type="submit" class="st-btn st-btn--secondary">Pause / Cancel</button>
+      </form>
+      {% endif %}
+      {% if package %}
+        <a href="/topics/{{ topic.topic_id }}/download" class="st-btn st-btn--secondary">Download JSON Package</a>
+        <form method="post" action="/topics/{{ topic.topic_id }}/export-wp" style="display:inline;">
+          <button type="submit" class="st-btn">Export to WordPress as Draft</button>
+        </form>
+      {% endif %}
+      {% if topic.wp_post_id %}
+        <span class="st-meta">Exported WP Draft ID: <strong>#{{ topic.wp_post_id }}</strong></span>
+      {% endif %}
+    </section>
+
+    <section class="st-card">
+      <h2>Claim-Level Verification Summary</h2>
+      <div class="st-counts">
+        <span>Supported: <strong>{{ report.counts.supported }}</strong></span>
+        <span>Contradicted: <strong>{{ report.counts.contradicted }}</strong></span>
+        <span>Unresolved: <strong>{{ report.counts.unresolved }}</strong></span>
+        <span>Non-factual: <strong>{{ report.counts.non_factual }}</strong></span>
+        <span>Open Critical Findings: <strong>{{ report.counts.critical_open }}</strong></span>
+        <span>Open High Findings: <strong>{{ report.counts.high_open }}</strong></span>
+      </div>
+
+      {% if report.findings %}
+      <table class="st-table">
+        <thead><tr><th>Severity</th><th>Perspective</th><th>Check</th><th>Explanation</th><th>Status / Action</th></tr></thead>
+        <tbody>
+          {% for f in report.findings %}
+          <tr>
+            <td><strong>{{ f.severity }}</strong></td>
+            <td>{{ f.perspective_id }}</td>
+            <td>{{ f.check_source }}</td>
+            <td>{{ f.explanation }}<br/><small class="st-muted">{{ f.recommended_action }}</small></td>
+            <td>
+              {% if f.status == 'open' %}
+              <form method="post" action="/topics/{{ topic.topic_id }}/findings/{{ f.finding_id }}/resolve">
+                <input type="hidden" name="resolution" value="resolved_qualified" />
+                <button type="submit" class="st-btn st-btn--small">Mark Resolved</button>
+              </form>
+              {% else %}
+              {{ f.status }}
+              {% endif %}
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+      {% else %}
+      <p class="st-muted">No verification findings recorded yet.</p>
+      {% endif %}
+    </section>
+
+    <section class="st-card">
+      <h2>Collected Sources ({{ report.sources|length }})</h2>
+      {% if report.sources %}
+      <ul class="st-sources">
+        {% for s in report.sources %}
+        <li>
+          <strong>[{{ s.source_id }}]</strong>
+          <a href="{{ s.original_url }}" target="_blank" rel="noopener noreferrer">{{ s.title }}</a>
+          — <em>{{ s.source_type }}</em> ({{ s.retrieval_status }})
+        </li>
+        {% endfor %}
+      </ul>
+      {% else %}
+      <p class="st-muted">No sources retrieved yet.</p>
+      {% endif %}
+    </section>
+  </main>
+</body>
+</html>

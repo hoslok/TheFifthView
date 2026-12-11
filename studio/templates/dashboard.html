@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Fifth View Studio</title>
+  <link rel="stylesheet" href="/static/studio.css" />
+</head>
+<body>
+  <header class="st-header">
+    <div class="st-wrap">
+      <h1>The Fifth View Studio</h1>
+      <span class="st-meta">Local Editorial &amp; Verification Engine · Total AI Spend: <strong>${{ total_spend }}</strong></span>
+    </div>
+  </header>
+
+  <main class="st-wrap st-grid">
+    <section class="st-card">
+      <h2>New Policy Topic</h2>
+      <form method="post" action="/topics/create" class="st-form">
+        <label>Topic / Policy Question
+          <input type="text" name="title" placeholder="e.g., India's Post-2026 Delimitation Debate" required />
+        </label>
+        <label>Working Headline (optional)
+          <input type="text" name="working_headline" placeholder="Optional headline" />
+        </label>
+        <label>Editorial Instructions &amp; Scope
+          <textarea name="instructions" rows="3" placeholder="Key constitutional provisions, recent committees, or specific questions to investigate..."></textarea>
+        </label>
+        <label>Max Topic Budget (USD)
+          <input type="number" step="0.25" min="0.50" max="20.00" name="max_budget_usd" value="{{ default_budget }}" />
+        </label>
+        <button type="submit" class="st-btn">Create Topic</button>
+      </form>
+    </section>
+
+    <section class="st-card">
+      <h2>Recent Topics</h2>
+      {% if topics %}
+      <table class="st-table">
+        <thead><tr><th>Topic</th><th>Status</th><th>Stage</th><th>WP Draft</th></tr></thead>
+        <tbody>
+          {% for t in topics %}
+          <tr>
+            <td><a href="/topics/{{ t.topic_id }}">{{ t.title }}</a></td>
+            <td><span class="st-badge st-badge--{{ t.status }}">{{ t.status }}</span></td>
+            <td>{{ t.current_stage or '—' }}</td>
+            <td>{% if t.wp_post_id %}#{{ t.wp_post_id }}{% else %}—{% endif %}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+      {% else %}
+      <p class="st-muted">No topics created yet.</p>
+      {% endif %}
+    </section>
+  </main>
+</body>
+</html>

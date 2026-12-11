@@ -1,0 +1,219 @@
+/* The Fifth View — Five-Perspective Selector & Editorial Blocks */
+:root {
+  --fv-far-left: #1E3A5F;
+  --fv-centre-left: #46698C;
+  --fv-centre: #595954;
+  --fv-centre-right: #9C6B21;
+  --fv-far-right: #96402B;
+  --fv-paper: #F7F5EF;
+  --fv-surface: #FFFFFF;
+  --fv-ink: #20211F;
+  --fv-muted: #5C5E5A;
+  --fv-border: #DEDCD4;
+  --fv-accent: #7A1F28;
+}
+
+.fv-fixture-banner {
+  background: #FFF3CD;
+  border: 1px solid #E6C76B;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1.5rem;
+  font-family: var(--fv-font-sans, system-ui, sans-serif);
+  font-size: 0.9rem;
+}
+
+.fv-editorial-summary {
+  font-size: 1.2rem;
+  line-height: 1.55;
+  color: var(--fv-muted);
+  margin-bottom: 2rem;
+  border-left: 3px solid var(--fv-accent);
+  padding-left: 1rem;
+}
+
+.fv-shared-background {
+  background: var(--fv-surface);
+  border: 1px solid var(--fv-border);
+  padding: 1.5rem 1.75rem;
+  margin-bottom: 2rem;
+}
+
+.fv-section-kicker {
+  font-family: var(--fv-font-sans, system-ui, sans-serif);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--fv-accent);
+  margin-bottom: 0.35rem;
+}
+
+.fv-tablist-sticky {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--fv-paper);
+  border-top: 1px solid var(--fv-border);
+  border-bottom: 2px solid var(--fv-ink);
+  padding: 0.5rem 0;
+  margin: 1.5rem 0;
+}
+
+.fv-tablist {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.25rem;
+}
+
+.fv-tab {
+  appearance: none;
+  background: transparent;
+  border: 1px solid transparent;
+  border-bottom: 3px solid transparent;
+  padding: 0.6rem 0.35rem;
+  cursor: pointer;
+  font-family: var(--fv-font-sans, system-ui, sans-serif);
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--fv-muted);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.fv-tab:hover {
+  background: rgba(32, 33, 31, 0.04);
+  color: var(--fv-ink);
+}
+
+.fv-tab:focus-visible {
+  outline: 2px solid var(--fv-ink);
+  outline-offset: 2px;
+}
+
+.fv-tab-indicator {
+  width: 24px;
+  height: 3px;
+  border-radius: 2px;
+  background: currentColor;
+}
+
+.fv-tab--far_left { --tab-color: var(--fv-far-left); }
+.fv-tab--centre_left { --tab-color: var(--fv-centre-left); }
+.fv-tab--centre { --tab-color: var(--fv-centre); }
+.fv-tab--centre_right { --tab-color: var(--fv-centre-right); }
+.fv-tab--far_right { --tab-color: var(--fv-far-right); }
+
+.fv-tab[aria-selected="true"] {
+  background: var(--fv-surface);
+  color: var(--fv-ink);
+  font-weight: 600;
+  border-color: var(--fv-border);
+  border-bottom-color: var(--tab-color);
+}
+
+.fv-tab[aria-selected="true"] .fv-tab-indicator {
+  background: var(--tab-color);
+  width: 36px;
+}
+
+.fv-tab-label-short {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .fv-tab-label-full { display: none; }
+  .fv-tab-label-short { display: inline; font-size: 0.75rem; }
+}
+
+/* Progressive enhancement: JS-enabled hides inactive panels; no-JS shows all cleanly */
+.fv-js-enabled .fv-panel[hidden] {
+  display: none;
+}
+
+.fv-panel {
+  margin-bottom: 2.5rem;
+}
+
+.fv-perspective-badge {
+  display: inline-block;
+  font-family: var(--fv-font-sans, system-ui, sans-serif);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.25rem 0.6rem;
+  border-left: 4px solid var(--fv-ink);
+  background: var(--fv-surface);
+  margin-bottom: 0.75rem;
+}
+
+.fv-badge--far_left { border-left-color: var(--fv-far-left); color: var(--fv-far-left); }
+.fv-badge--centre_left { border-left-color: var(--fv-centre-left); color: var(--fv-centre-left); }
+.fv-badge--centre { border-left-color: var(--fv-centre); color: var(--fv-centre); }
+.fv-badge--centre_right { border-left-color: var(--fv-centre-right); color: var(--fv-centre-right); }
+.fv-badge--far_right { border-left-color: var(--fv-far-right); color: var(--fv-far-right); }
+
+.fv-panel-thesis {
+  background: var(--fv-surface);
+  border-left: 3px solid var(--fv-border);
+  padding: 0.85rem 1.1rem;
+  margin: 1rem 0 1.5rem;
+  font-style: normal;
+}
+
+.fv-table-scroll {
+  overflow-x: auto;
+  margin: 1rem 0 2rem;
+}
+
+.fv-comparison-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--fv-surface);
+  font-size: 0.9rem;
+}
+
+.fv-comparison-table th,
+.fv-comparison-table td {
+  border: 1px solid var(--fv-border);
+  padding: 0.65rem 0.75rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.fv-comparison-table thead th {
+  background: #EFECE3;
+  font-family: var(--fv-font-sans, system-ui, sans-serif);
+  font-size: 0.8rem;
+}
+
+.fv-ad-slot {
+  margin: 1.75rem 0;
+  padding: 0.5rem;
+  background: #F1EFE8;
+  border: 1px dashed var(--fv-border);
+  min-height: 90px;
+  text-align: center;
+}
+
+.fv-ad-label {
+  display: block;
+  font-family: var(--fv-font-sans, system-ui, sans-serif);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--fv-muted);
+  margin-bottom: 0.35rem;
+}
+
+.fv-disclosure {
+  margin-top: 2rem;
+  padding: 1rem 1.25rem;
+  background: var(--fv-surface);
+  border: 1px solid var(--fv-border);
+  font-size: 0.9rem;
+  color: var(--fv-muted);
+}

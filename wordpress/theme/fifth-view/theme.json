@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 2,
+  "settings": {
+    "color": {
+      "palette": [
+        { "slug": "paper", "color": "#F7F5EF", "name": "Paper" },
+        { "slug": "surface", "color": "#FFFFFF", "name": "Surface" },
+        { "slug": "ink", "color": "#20211F", "name": "Ink" },
+        { "slug": "muted", "color": "#5C5E5A", "name": "Muted Ink" },
+        { "slug": "border", "color": "#DEDCD4", "name": "Border" },
+        { "slug": "accent", "color": "#7A1F28", "name": "Editorial Burgundy" }
+      ]
+    },
+    "layout": {
+      "contentSize": "720px",
+      "wideSize": "1160px"
+    }
+  }
+}
